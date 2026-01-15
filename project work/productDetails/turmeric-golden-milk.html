@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@48,400,0,0" />
+    <title>Organic Quinoa - EcoMart</title>
+    <link rel="stylesheet" href="ProductDetail.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-logo">EcoMart</div>
+        <ul class="nav-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../pages/products.html">Products</a></li>
+            <li><a href="../pages/blog.html">Blog</a></li>
+            <li><a href="../pages/research.html">Research</a></li>
+            <li><a href="../pages/about.html">About us</a></li>
+            <li><a href="../pages/contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-icons">
+            <div class="nav-shoppingcart">
+                <span class="material-symbols-outlined">shopping_bag</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Product Detail -->
+    <div class="product-detail-container">
+        <div class="product-image-main">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWofXkUaXrEN40Dh_JgG6NPh-0LPOEPQlKBw&s" alt="Turmeric Golden Milk">
+            <div class="eco-badge">100% Organic</div>
+        </div>
+
+        <div class="product-info">
+            <h1>Turmeric Golden Milk</h1>
+            <p class="category"> Organic Groceries</p>
+
+            <div class="price-section">
+                <span class="price">$12.99</span>
+                <span class="per-unit">/ 500g</span>
+            </div>
+            
+            <p class="description">
+                Premium quality organic quinoa, packed with complete protein, fiber, iron, and essential amino acids. 
+                Perfect for salads, bowls, pilafs and as a nutritious rice alternative. Certified organic and non-GMO.
+            </p>
+
+            <div class="product-actions">
+                <div class="quantity-selector">
+                    <button class="qty-btn" onclick="decrementQty()">−</button>
+                    <input type="number" id="quantity" value="1" min="1" readonly>
+                    <button class="qty-btn" onclick="incrementQty()">+</button>
+                </div>
+                <button class="add-to-cart-btn" onclick="addToCart()">Add to Cart</button>
+            </div>
+
+            <div class="features-section">
+                <div class="feature-card">
+                    <div class="feature-icon">🌱</div>
+                    <h4>100% Organic</h4>
+                    <p>Certified organic</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🚫</div>
+                    <h4>Non-GMO</h4>
+                    <p>No genetic modification</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💪</div>
+                    <h4>High Protein</h4>
+                    <p>Complete amino acids</p>
+                </div>
+            </div>
+
+            <div class="product-meta">
+                <p><strong>✓ Benefits:</strong> Gluten-free, high in antioxidants, supports muscle repair and heart health</p>
+                <p><strong>📦 Storage:</strong> Keep in a cool, dry place in an airtight container</p>
+                <p><strong>🍽️ Usage:</strong> Rinse before cooking. Use 1:2 ratio (quinoa:water). Simmer for 15-20 minutes</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h3>EcoMart</h3>
+                <p>Your trusted destination for sustainable, eco-friendly products that support conscious living and a greener future.</p>
+            </div>
+        </div>
+        <hr class="footer-divider">
+        <p class="footer-copy">Copyright © 2025 EcoMart</p>
+    </footer>
+
+    <script>
+        function incrementQty() {
+            const input = document.getElementById('quantity');
+            input.value = parseInt(input.value) + 1;
+        }
+
+        function decrementQty() {
+            const input = document.getElementById('quantity');
+            if (parseInt(input.value) > 1) {
+                input.value = parseInt(input.value) - 1;
+            }
+        }
+
+        function addToCart() {
+            const qty = document.getElementById('quantity').value;
+            alert(`Added ${qty} item(s) to cart!`);
+            // Here you would typically add cart functionality
+        }
+    </script>
+
+</body>
+</html>
